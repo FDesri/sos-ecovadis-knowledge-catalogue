@@ -35,11 +35,11 @@ sources: [ecovadis-methodology, eu-csrd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [achats-responsables-par-ou-commencer, mesures-achats-responsables, enseignements-ecovadis-sustain-2026]
 faq:
@@ -73,7 +73,7 @@ Segmentez la base fournisseurs sur au moins trois dimensions : risque de durabil
 | B | Risque moyen, dépense moyenne | Déploiement EcoVadis progressif, auto-évaluation aux premiers cycles, seuil de score au cycle 2 |
 | C | Risque faible, dépense faible | Signature du code de conduite, auto-déclaration, revue au renouvellement de contrat |
 
-L'enjeu est aussi réglementaire : la [CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) exige une vigilance proportionnée sur les chaînes de valeur — avec le [paquet Omnibus](https://finance.ec.europa.eu/) tel que proposé, la transposition est repoussée au 26 juillet 2028, avec une application échelonnée attendue à partir de 2029. La segmentation n'est pas seulement une bonne pratique : c'est l'architecture de programme que les régulateurs s'attendent à voir documentée.
+L'enjeu est aussi réglementaire : la [CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) exige une vigilance proportionnée sur les chaînes de valeur — avec le [paquet Omnibus](https://finance.ec.europa.eu/) adopté en février 2026, la transposition est fixée au 26 juillet 2028 et l'application à juillet 2029, pour les entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires. La segmentation n'est pas seulement une bonne pratique : c'est l'architecture de programme que les régulateurs s'attendent à voir documentée.
 
 ## Étape 2 : comment rendre les exigences contractuelles ?
 

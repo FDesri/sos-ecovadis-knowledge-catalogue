@@ -35,11 +35,11 @@ sources: [ecovadis-methodology, eu-csrd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [duurzame-inkoop-waar-beginnen, duurzame-inkoop-maatregelen, lessen-van-ecovadis-sustain-2026]
 faq:
@@ -73,7 +73,7 @@ Segmenteer de leveranciersbasis op minstens drie dimensies: duurzaamheidsrisico 
 | B | Gemiddeld risico, gemiddelde uitgave | Gefaseerde EcoVadis-uitrol, zelfbeoordeling in de eerste cycli, scoredrempel in cyclus 2 |
 | C | Laag risico, lage uitgave | Ondertekening gedragscode, eigen verklaring, review bij contractverlenging |
 
-Dit telt ook voor de naleving: de [CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) vereist proportionele zorgplicht over de waardeketens — met het [Omnibus-pakket](https://finance.ec.europa.eu/) zoals voorgesteld is de omzetting verschoven naar 26 juli 2028, met gefaseerde toepassing verwacht vanaf 2029. Segmentatie is niet louter goede praktijk: het is de programma-architectuur die regelgevers gedocumenteerd verwachten te zien.
+Dit telt ook voor de naleving: de [CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) vereist proportionele zorgplicht over de waardeketens — met het [Omnibus-pakket](https://finance.ec.europa.eu/), goedgekeurd in februari 2026, is de omzetting vastgelegd op 26 juli 2028 en de toepassing vanaf juli 2029, voor ondernemingen met meer dan 5.000 werknemers en 1,5 miljard euro omzet. Segmentatie is niet louter goede praktijk: het is de programma-architectuur die regelgevers gedocumenteerd verwachten te zien.
 
 ## Stap 2: hoe maakt u de eisen contractueel hard?
 

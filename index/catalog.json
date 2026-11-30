@@ -2532,10 +2532,10 @@
     "efrag-vsme",
     "eu-csrd"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -2713,10 +2713,10 @@
     "eu-csrd",
     "gri-standards"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -3050,10 +3050,10 @@
     "esgim-portfolio",
     "eu-csrd"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -3222,10 +3222,10 @@
     "ecovadis-methodology",
     "esgim-portfolio"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -5115,10 +5115,10 @@
     "ghg-protocol",
     "sbti"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -6649,10 +6649,10 @@
     "ecovadis-methodology",
     "eu-csddd"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -6699,7 +6699,7 @@
       },
       {
        "q": "Does the CSDDD apply to mid-market companies?",
-       "a": "Not directly — Directive 2024/1760 formally applies to companies with more than 1,000 employees and €450 million turnover. But those large customers must exercise due diligence across their value chains, so their obligations flow to you as a supplier. Under the Omnibus package, transposition is proposed by 26 July 2027, first application from 26 July 2028."
+       "a": "Not directly — since Omnibus I, Directive 2024/1760 only covers companies with more than 5,000 employees and €1.5 billion worldwide turnover. But those large customers must exercise due diligence across their value chains, so their obligations flow to you as a supplier. Omnibus I (Directive (EU) 2026/470) sets transposition by 26 July 2028 and application from July 2029."
       }
      ]
     },
@@ -6740,7 +6740,7 @@
       },
       {
        "q": "La CSDDD s'applique-t-elle aux entreprises de taille intermédiaire ?",
-       "a": "Pas directement — la directive 2024/1760 s'applique formellement aux entreprises de plus de 1 000 salariés et 450 M€ de chiffre d'affaires. Mais ces grands clients doivent exercer leur devoir de vigilance sur toute leur chaîne de valeur : leurs obligations ruissellent vers vous en tant que fournisseur. Avec le paquet Omnibus, la transposition est proposée pour le 26 juillet 2027, la première application au 26 juillet 2028."
+       "a": "Pas directement — depuis l'Omnibus I, la directive 2024/1760 ne vise plus que les entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires mondial. Mais ces grands clients doivent exercer leur devoir de vigilance sur toute leur chaîne de valeur : leurs obligations ruissellent vers vous en tant que fournisseur. La directive Omnibus I (UE) 2026/470 fixe la transposition au 26 juillet 2028 et l'application à juillet 2029."
       }
      ]
     },
@@ -6782,7 +6782,7 @@
       },
       {
        "q": "Is de CSDDD van toepassing op middelgrote ondernemingen?",
-       "a": "Niet rechtstreeks — richtlijn 2024/1760 geldt formeel voor ondernemingen met meer dan 1.000 werknemers en 450 miljoen euro omzet. Maar die grote klanten moeten zorgplicht uitoefenen over hun hele waardeketen: hun verplichtingen sijpelen door naar u als leverancier. Met het Omnibus-pakket is de omzetting voorgesteld tegen 26 juli 2027, de eerste toepassing vanaf 26 juli 2028."
+       "a": "Niet rechtstreeks — sinds Omnibus I geldt richtlijn 2024/1760 enkel nog voor ondernemingen met meer dan 5.000 werknemers en 1,5 miljard euro wereldwijde omzet. Maar die grote klanten moeten zorgplicht uitoefenen over hun hele waardeketen: hun verplichtingen sijpelen door naar u als leverancier. Omnibus I (richtlijn (EU) 2026/470) legt de omzetting vast tegen 26 juli 2028 en de toepassing vanaf juli 2029."
       }
      ]
     }
@@ -6824,10 +6824,10 @@
     "ecovadis-methodology",
     "eu-csrd"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -7452,10 +7452,10 @@
     "ecovadis-methodology",
     "efrag-vsme"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -7569,9 +7569,9 @@
     "ecovadis-methodology"
    ],
    "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -7679,9 +7679,9 @@
     "ecovadis-methodology"
    ],
    "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -9226,10 +9226,10 @@
     "ecovadis-medals",
     "ecovadis-methodology"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -9343,10 +9343,10 @@
    "sources": [
     "ecovadis-methodology"
    ],
-   "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "date_updated": "2026-11-30",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -11393,9 +11393,9 @@
     "ecovadis-methodology"
    ],
    "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -12533,9 +12533,9 @@
     "gri-standards"
    ],
    "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -12651,9 +12651,9 @@
     "ecovadis-methodology"
    ],
    "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -14457,9 +14457,9 @@
     "ecovadis-methodology"
    ],
    "date_updated": "2026-08-27",
-   "verified_at": "2026-08-27",
+   "verified_at": "2026-11-30",
    "volatility": "event-driven",
-   "review_due": "2026-11-27",
+   "review_due": "2027-02-28",
    "indexable": true,
    "effective_status": "published",
    "hubs": [
@@ -14652,4 +14652,4 @@
    "parent_hub": "donneur-d-ordres"
   }
  ]
-}
+}

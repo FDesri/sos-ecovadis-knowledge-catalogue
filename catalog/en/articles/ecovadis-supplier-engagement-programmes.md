@@ -34,11 +34,11 @@ sources: [ecovadis-methodology, eu-csrd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [sustainable-procurement-where-to-start, sustainable-procurement-measures, ecovadis-sustain-2026-takeaways]
 faq:
@@ -72,7 +72,7 @@ Segment the supplier base across at least three dimensions: sustainability risk 
 | B | Medium risk, medium spend | Phased EcoVadis rollout, self-assessment in early cycles, score threshold at cycle 2 |
 | C | Low risk, low spend | Code-of-conduct sign-off, self-declaration, reviewed at contract renewal |
 
-This matters for compliance too: the [CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) requires proportionate due diligence across value chains — under the [Omnibus package](https://finance.ec.europa.eu/) as currently proposed, transposition is extended to 26 July 2028, with phased application expected from 2029. Segmentation is not just good practice; it is the programme architecture regulators expect to see documented.
+This matters for compliance too: the [CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) requires proportionate due diligence across value chains — under the [Omnibus package](https://finance.ec.europa.eu/) adopted in February 2026, transposition is set for 26 July 2028 and application from July 2029, for companies with more than 5,000 employees and €1.5 billion turnover. Segmentation is not just good practice; it is the programme architecture regulators expect to see documented.
 
 ## Step 2: how do you make requirements contractually real?
 

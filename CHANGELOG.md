@@ -5,6 +5,32 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Versionnement : le catalogue suit un versionnement sémantique propre, distinct
 du champ `version` de chaque fiche.
 
+## [2.1.1] — 2026-11-30
+
+Révision de fraîcheur (D32, D33) : les 16 objets `event-driven` vérifiés le
+2026-08-27 (48 fichiers FR/EN/NL) arrivaient à échéance le 2026-11-27 et
+sortaient des surfaces indexables, ce qui faisait échouer la CI.
+
+### Modifié
+
+- Faits revérifiés au 2026-11-30 ; `verified_at` reporté sur les 48 fichiers.
+- CSDDD après Omnibus I (directive (UE) 2026/470) : seuils 5 000 salariés et
+  1,5 Md€, transposition au 26/07/2028, application à juillet 2029
+  (kb-0040, kb-0041).
+- CSRD après Omnibus I : seuils 1 000 salariés et 450 M€ (kb-0017, kb-0121).
+- VSME devenue « Voluntary Standard » de l'UE (règlement délégué (UE)
+  2026/1560) et renommée VS/VSME chez EcoVadis le 14/10/2026 (kb-0016,
+  kb-0104, kb-0121).
+- GRI « with reference » : jusqu'à 75/100 depuis avril 2026, contradiction
+  corrigée (kb-0017, kb-0020).
+- Année de référence obligatoire pour les objectifs chiffrés depuis le
+  14/10/2026 (kb-0016, kb-0031).
+- Seuils de médailles différenciés par taille à partir du 12/01/2027
+  (kb-0016, kb-0019, kb-0020, kb-0120).
+- UK SRS final depuis le 25/02/2026 ; dates d'application EUDR (kb-0017).
+- `version` incrémentée et `date_updated` mise au jour sur les 30 fichiers
+  modifiés ; index régénérés.
+
 ## [2.1.0] — 2026-09-01
 
 Le catalogue devient un site. Jusqu'ici il n'existait qu'en Markdown sur GitHub,

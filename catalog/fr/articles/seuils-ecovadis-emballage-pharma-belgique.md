@@ -35,11 +35,11 @@ sources: [ecovadis-medals, ecovadis-methodology, esgim-portfolio]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [rising-bar-exigences-croissantes-2026, pourquoi-la-medaille-bronze-est-plus-difficile, criteres-actives-ecovadis-par-secteur, comprendre-la-fiche-devaluation-ecovadis]
 faq:
@@ -103,7 +103,7 @@ La Belgique est un pôle biopharma majeur (Pfizer, GSK, Janssen) : les équipeme
 
 ## À quoi s'attendre en 2025-2026 ?
 
-Depuis le 1er janvier 2025, les **scores non arrondis** valorisent les progrès fins (60 → 62,3). À partir de 2026 : l'alignement **[GRI](https://www.globalreporting.org/standards/)** devient plus rigoureux (une « référence à la [GRI](https://www.globalreporting.org/standards/) » ne suffit plus — il faut une utilisation substantielle des indicateurs), et EcoVadis valorise davantage la **divulgation publique des KPI** (site web, rapport annuel) plutôt que les documents internes. Pour les PME non soumises à la [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj), la norme **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)** est intégrée : module **Basic → score maximum 75/100**, module **Comprehensive → jusqu'à 100/100**.
+Depuis le 1er janvier 2025, les **scores non arrondis** valorisent les progrès fins (60 → 62,3). À partir de 2026 : un rapport **[GRI](https://www.globalreporting.org/standards/)** « with reference to » peut atteindre 75/100 en Rapports depuis avril 2026, le « in accordance with » restant la voie vers 100/100, et EcoVadis valorise davantage la **divulgation publique des KPI** (site web, rapport annuel) plutôt que les documents internes. Pour les PME non soumises à la [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj), la norme **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)** est intégrée : module **Basic → score maximum 75/100**, module **Comprehensive → jusqu'à 100/100**.
 
 ## Quels sont les trois axes stratégiques ?
 
@@ -118,3 +118,4 @@ Depuis le 1er janvier 2025, les **scores non arrondis** valorisent les progrès 
 - Committed (45+) et Fast Mover (34-44, +6 pts/18 mois) reconnaissent le socle et la dynamique.
 - La veille 360° peut annuler l'éligibilité indépendamment du score ; la [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) plafonne à 75 (Basic) ou ouvre le 100 (Comprehensive).
 - Emballage et équipement pharma belges : filières historiquement excellentes, donc barre encore plus haute — la RHI fait du score une condition d'accès au panel pharma.
+- À partir du 12 janvier 2027, EcoVadis différencie les seuils de médailles selon la taille de l'entreprise : à suivre de près pour les PME belges.

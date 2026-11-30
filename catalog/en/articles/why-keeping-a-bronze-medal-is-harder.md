@@ -33,11 +33,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology, efrag-vsme,
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [ecovadis-rising-standards-2026, external-climate-risk-assessment, adapting-to-environmental-disruptions, from-committed-badge-to-bronze]
 faq:
@@ -73,6 +73,10 @@ In three years EcoVadis changed in nature: from a fixed score to continuous perc
 - **Recognition of [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) and [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) standards**: new strengths for reports compliant with EFRAG's [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) standard (European SMEs) and with [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)/[ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj).
 - **Integration of external environmental risks** ([ENV7003](external-climate-risk-assessment.md)) and **actions against external environmental disruptions** ([ENV7012](adapting-to-environmental-disruptions.md)).
 
+**In 2027 (announced):**
+
+- **Medal thresholds differentiated by size**: from 12 January 2027, thresholds vary with company size. Smaller companies may find a medal easier to reach; larger ones may find it harder to keep Gold or Platinum.
+
 ## Why has earning and keeping a medal become harder?
 
 - **Continuous competition (percentiles vs fixed scores)**: score thresholds rise constantly as the EcoVadis network grows and improves. The estimated indicative score for Gold went from **77/100 in July 2025 to 78/100 in January 2026**.
@@ -86,3 +90,4 @@ In three years EcoVadis changed in nature: from a fixed score to continuous perc
 - 2025 hardened the questionnaire (circular economy, living wage) and created the XL category.
 - 2026 personalises materiality, refines the 360° Watch and rewards [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)/ESRS.
 - The four combined effects: rising thresholds, mandatory public reporting, strict evidence breakdowns, and a 360° Watch able to block medals for 3 to 5 years.
+- 2027 differentiates medal thresholds by company size.

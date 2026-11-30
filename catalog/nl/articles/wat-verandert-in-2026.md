@@ -33,11 +33,11 @@ sources: [ecovadis-medals, ecovadis-methodology, efrag-vsme, eu-csrd, gri-standa
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [rising-bar-strengere-normen-2026, methodologie-updates-q2-2026, de-ecovadis-scorecard-begrijpen, sterke-ecovadis-indieningen-opbouwen]
 faq:
@@ -85,21 +85,21 @@ faq:
 
 **Erkent EcoVadis [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)-rapportering zoals [GRI](https://www.globalreporting.org/standards/)?** Ja: de [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) (de CSRD-standaarden) zijn erkend als formeel kader. Vanaf 2026 telt formele naleving meer dan "ernaar verwijzen" — rapporteren in overeenstemming met de ESRS levert alle punten op, net als [GRI](https://www.globalreporting.org/standards/) "in accordance with".
 
-**Volstaat "with reference to GRI" niet meer?** Klopt — een belangrijke wijziging in 2026. Vroeger leverde "prepared with reference to GRI" punten op zonder volledige naleving; nu vraagt EcoVadis "in accordance with" GRI (of substantieel aangetoond gebruik van de indicatoren en principes), en hetzelfde voor CSRD/ESRS. Gedeeltelijke toepassing krijgt nog wat krediet; de hoogste scores vragen formele naleving. Dat weerspiegelt de verscherpte aandacht voor greenwashing.
+**Volstaat "with reference to GRI" niet meer?** Het volstaat voor een goede score, niet voor het maximum. Sinds 14 april 2026 kan een GRI-rapport "with reference to" tot 75/100 halen op Rapportering als de andere kwaliteitscriteria vervuld zijn; vroeger leverde het enkel een sterkte op, zonder specifieke score. De 100/100 blijft voorbehouden aan GRI "in accordance with", ESRS-naleving of de volledige VSME.
 
 **Ons herbeoordelingsvenster spoort niet met de CSRD-deadlines van golf 1. Wat nu?** EcoVadis biedt flexibiliteit: vraag via de support een verlenging van de scorecardgeldigheid of stel de herbeoordeling uit, met duidelijke motivering. Velen plannen hun indiening na de publicatie van het CSRD-rapport; alternatieven: indienen met de beschikbare informatie en later actualiseren, of specifiek voor EcoVadis CSRD-conforme documentatie voorbereiden. Contacteer de support vroeg.
 
-**Is GRI beter dan IFRS of ESRS?** Ze dienen andere doelen: GRI is impactgericht en multi-stakeholder; IFRS is investeerdersgericht (financiële materialiteit); de ESRS combineren beide via dubbele materialiteit en zijn verplicht onder de CSRD. Alle drie zijn erkend — wat vanaf 2026 telt, is formele naleving. Let op: "in accordance with GRI" scoort maximaal; "in reference to GRI" niet meer.
+**Is GRI beter dan IFRS of ESRS?** Ze dienen andere doelen: GRI is impactgericht en multi-stakeholder; IFRS is investeerdersgericht (financiële materialiteit); de ESRS combineren beide via dubbele materialiteit en zijn verplicht onder de CSRD. Alle drie zijn erkend — wat vanaf 2026 telt, is formele naleving. Let op: "in accordance with GRI" kan 100/100 halen; "with reference to GRI" plafonneert op 75/100.
 
 **Kan een Amerikaans bedrijf met [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) rapporteren?** Ja. [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) is door EFRAG voor Europese kmo's ontwikkeld, maar de principes gelden overal, en EcoVadis erkent het als legitieme gestructureerde rapportering — volledig en minder zwaar dan een integraal GRI of ESRS. Ga wel na of VSME ook aan de verwachtingen van uw stakeholders voldoet tegenover Amerikaanse kaders (SASB/IFRS).
 
-**Aanvaardt EcoVadis VSME voor mid-caps (bijvoorbeeld 750 VTE)?** Er is geen strikt verbod, maar met 750 VTE nadert u het verplichte CSRD-toepassingsgebied en kunnen analisten een vereenvoudigde standaard in vraag stellen; op die schaal sluit GRI "in accordance with" wellicht beter aan bij de verwachtingen.
+**Aanvaardt EcoVadis VSME voor mid-caps (bijvoorbeeld 750 VTE)?** Ja. Sinds Omnibus I geldt de CSRD enkel nog voor ondernemingen met meer dan 1.000 werknemers en 450 miljoen euro omzet, en de Europese vrijwillige standaard (voorheen VSME) richt zich tot ondernemingen tot 1.000 werknemers: een mid-cap met 750 VTE valt binnen die doelgroep. Analisten kunnen op die schaal wel meer verwachten; GRI "in accordance with" blijft de weg naar de topscore.
 
-**Wordt de UK SRS aanvaard?** Naar verwachting wel, zodra formeel ingevoerd — hij spoort met ISSB, dat al erkend is. Er kan vertraging zitten op de expliciete vermelding in de methodologie; verwijs intussen naar UK SRS met vermelding van de ISSB-afstemming.
+**Wordt de UK SRS aanvaard?** Zeer waarschijnlijk. UK SRS S1 en S2 zijn definitief sinds 25 februari 2026 en vrijwillig bruikbaar; ze volgen ISSB, dat EcoVadis al erkent. Tot de methodologie ze expliciet vermeldt, verwijst u naar UK SRS met vermelding van de ISSB-afstemming.
 
 **Telt een [UNGC](https://unglobalcompact.org/participation/report/cop) Communication on Progress als extern duurzaamheidsrapport?** Een COP levert punten op onder **Aansluitingen**, en kan wat rapporteringskrediet opleveren als hij relevante KPI's met meerjarige trends bevat — maar hij weegt niet zo zwaar als een formeel rapporteringskader. Is de COP uw voornaamste rapportering, maak ze dan volledig en datarijk, en overweeg aanvulling.
 
-**Vraagt EcoVadis naar EUDR-naleving?** Ja — in de secties Milieu en Duurzame Inkoop, vooral voor bedrijven die met de gedekte grondstoffen werken (runderen, cacao, koffie, palmolie, rubber, soja, hout en afgeleiden): ontbossingsbeleid, due-diligenceprocessen, traceerbaarheidssystemen, risicobeheer. Naarmate de handhaving start, weegt de paraatheid zwaarder.
+**Vraagt EcoVadis naar EUDR-naleving?** Ja — in de secties Milieu en Duurzame Inkoop, vooral voor bedrijven die met de gedekte grondstoffen werken (runderen, cacao, koffie, palmolie, rubber, soja, hout en afgeleiden): ontbossingsbeleid, due-diligenceprocessen, traceerbaarheidssystemen, risicobeheer. De EUDR geldt vanaf 30 december 2026 voor grote en middelgrote ondernemingen en vanaf 30 juni 2027 voor micro- en kleine ondernemingen: de paraatheid weegt steeds zwaarder.
 
 ## Hoe werkt de materialiteitspersonalisatie?
 

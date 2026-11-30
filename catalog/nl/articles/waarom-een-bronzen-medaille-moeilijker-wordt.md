@@ -33,11 +33,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology, efrag-vsme,
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [rising-bar-strengere-normen-2026, externe-klimaatrisicos, milieuverstoringen-aanpakken, van-committed-badge-naar-brons]
 faq:
@@ -73,6 +73,10 @@ In drie jaar veranderde EcoVadis van aard: van een vaste score naar continue per
 - **Erkenning van de [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)- en [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)-standaarden**: nieuwe sterktes voor rapporten conform de [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)-standaard van EFRAG (Europese kmo's) en de [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)/[ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj).
 - **Integratie van externe milieurisico's** ([ENV7003](externe-klimaatrisicos.md)) en van **acties tegen externe milieuverstoringen** ([ENV7012](milieuverstoringen-aanpakken.md)).
 
+**In 2027 (aangekondigd):**
+
+- **Medailledrempels per ondernemingsgrootte**: vanaf 12 januari 2027 verschillen de drempels naargelang de grootte van de onderneming. Kleinere ondernemingen halen mogelijk makkelijker een medaille; grotere behouden Goud of Platinum mogelijk moeilijker.
+
 ## Waarom is een medaille behalen en behouden moeilijker geworden?
 
 - **Continue competitie (percentielen vs vaste scores)**: de scoredrempels stijgen voortdurend naarmate het EcoVadis-netwerk groeit en verbetert. De indicatieve score voor Goud ging van **77/100 in juli 2025 naar 78/100 in januari 2026**.
@@ -86,3 +90,4 @@ In drie jaar veranderde EcoVadis van aard: van een vaste score naar continue per
 - 2025 verstrengde de vragenlijst (circulaire economie, leefbaar loon) en creëerde de XL-categorie.
 - 2026 personaliseert de materialiteit, verfijnt de 360° Watch en waardeert [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)/ESRS.
 - De vier gecombineerde effecten: stijgende drempels, verplichte publieke rapportering, strikte bewijsuitsplitsingen, en een 360° Watch die medailles 3 tot 5 jaar kan blokkeren.
+- 2027 differentieert de medailledrempels naargelang de ondernemingsgrootte.

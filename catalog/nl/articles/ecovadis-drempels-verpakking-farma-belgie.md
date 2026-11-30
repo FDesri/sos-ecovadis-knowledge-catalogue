@@ -35,11 +35,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [rising-bar-strengere-normen-2026, waarom-een-bronzen-medaille-moeilijker-wordt, geactiveerde-criteria-per-sector, de-ecovadis-scorecard-begrijpen]
 faq:
@@ -103,7 +103,7 @@ België is een grote biofarmapool (Pfizer, GSK, Janssen): machinebouwers staan o
 
 ## Wat mag u verwachten in 2025-2026?
 
-Sinds 1 januari 2025 valoriseren **niet-afgeronde scores** fijne vooruitgang (60 → 62,3). Vanaf 2026: de **[GRI](https://www.globalreporting.org/standards/)**-afstemming wordt strenger (een loutere "verwijzing naar [GRI](https://www.globalreporting.org/standards/)" volstaat niet meer — substantieel gebruik van de indicatoren is vereist), en EcoVadis hecht meer waarde aan **publieke KPI-publicatie** (website, jaarverslag) dan aan interne documenten. Voor kmo's buiten de [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)-scope is de **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)**-norm geïntegreerd: **Basic-module → maximumscore 75/100**, **Comprehensive-module → tot 100/100**.
+Sinds 1 januari 2025 valoriseren **niet-afgeronde scores** fijne vooruitgang (60 → 62,3). Vanaf 2026: een **[GRI](https://www.globalreporting.org/standards/)**-rapport "with reference to" kan sinds april 2026 tot 75/100 halen op Rapportering, terwijl "in accordance with" de weg naar 100/100 blijft, en EcoVadis hecht meer waarde aan **publieke KPI-publicatie** (website, jaarverslag) dan aan interne documenten. Voor kmo's buiten de [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)-scope is de **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)**-norm geïntegreerd: **Basic-module → maximumscore 75/100**, **Comprehensive-module → tot 100/100**.
 
 ## Wat zijn de drie strategische assen?
 
@@ -118,3 +118,4 @@ Sinds 1 januari 2025 valoriseren **niet-afgeronde scores** fijne vooruitgang (60
 - Committed (45+) en Fast Mover (34-44, +6 ptn/18 maanden) erkennen het fundament en de dynamiek.
 - De [360° Watch](https://ecovadis.com/) kan de verkiesbaarheid tenietdoen ongeacht de score; [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) plafonneert op 75 (Basic) of opent de 100 (Comprehensive).
 - Belgische verpakking en farma-uitrusting: historisch excellente sectoren, dus een nog hogere lat — en de RHI maakt van de score een toegangsvoorwaarde tot het farmapanel.
+- Vanaf 12 januari 2027 differentieert EcoVadis de medailledrempels naargelang de ondernemingsgrootte: nauw op te volgen voor Belgische kmo's.

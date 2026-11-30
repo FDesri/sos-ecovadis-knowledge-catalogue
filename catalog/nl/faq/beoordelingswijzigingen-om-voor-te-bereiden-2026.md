@@ -29,15 +29,15 @@ sources: [ecovadis-methodology]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [wat-verandert-in-2026, rising-bar-strengere-normen-2026, methodologie-updates-q2-2026]
 ---
 
 # Op welke gewijzigde verwachtingen moet u zich voorbereiden in 2026?
 
-Drie evoluties verdienen opvolging. Ten eerste laat het **materialiteitspilootproject**, beschikbaar voor bepaalde sectoren, toe om niet-materiële milieuonderwerpen uit te sluiten — wat de beoordelingsscope wijzigt. Ten tweede zijn de **rapporteringseisen verstrengd**: een publiek duurzaamheidsrapport, afgestemd op een erkende standaard, is steeds vaker vereist om boven 50/100 te scoren op Rapportering. Ten derde **blijven de medailledrempels stijgen** met de groei van de databank: volgens de interne benchmark van ESGIM steeg de indicatieve Zilverscore van 68 naar 73 punten tussen juli 2025 en mei 2026. Wie zijn score behoudt zonder te verbeteren, ziet zijn medaille onder druk komen bij de herbeoordeling.
+Drie evoluties verdienen opvolging. Ten eerste laat het **materialiteitspilootproject**, beschikbaar voor bepaalde sectoren, toe om niet-materiële milieuonderwerpen uit te sluiten — wat de beoordelingsscope wijzigt. Ten tweede zijn de **rapporteringseisen verstrengd**: een publiek duurzaamheidsrapport, afgestemd op een erkende standaard, is steeds vaker vereist om boven 50/100 te scoren op Rapportering. Ten derde **blijven de medailledrempels stijgen** met de groei van de databank: volgens de interne benchmark van ESGIM steeg de indicatieve Zilverscore van 68 naar 73 punten tussen juli 2025 en mei 2026. Wie zijn score behoudt zonder te verbeteren, ziet zijn medaille onder druk komen bij de herbeoordeling. Voor 2027 kondigde EcoVadis medailledrempels aan die vanaf 12 januari verschillen naargelang de grootte van de onderneming.

@@ -32,11 +32,11 @@ sources: [ecovadis-methodology, efrag-vsme, eu-csrd, gri-standards]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [ecovadis-rising-standards-2026, ecovadis-methodology-updates-q2-2026, understanding-the-ecovadis-scorecard, build-strong-ecovadis-submissions-consistently]
 faq:
@@ -84,21 +84,21 @@ faq:
 
 **Will EcoVadis consider [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) reporting like [GRI](https://www.globalreporting.org/standards/)?** Yes: [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) (the CSRD standards) is recognised as a formal framework. From 2026, formal compliance matters more than "referencing" — reporting in accordance with ESRS earns full points, like [GRI](https://www.globalreporting.org/standards/) "in accordance with".
 
-**Is "with reference to GRI" no longer sufficient?** Correct — a significant 2026 change. Previously "prepared with reference to GRI" earned points without full compliance; now EcoVadis requires "in accordance with" GRI (or substantial demonstrated use of indicators and principles), and the same for CSRD/ESRS. Partial adoption still receives some credit; the highest scores require formal compliance. This reflects increased greenwashing scrutiny.
+**Is "with reference to GRI" no longer sufficient?** It is enough for a good score, not for the maximum. Since 14 April 2026, a GRI "with reference to" report can reach 75/100 on Reporting if the other quality criteria are met; before, it only earned a Strength, with no specific score. 100/100 remains reserved for GRI "in accordance with", ESRS compliance or full VSME.
 
 **Our reassessment window doesn't align with CSRD Wave 1 deadlines. What can we do?** EcoVadis offers flexibility: request a scorecard validity extension or postpone reassessment via support with clear justification. Many companies time their submission after CSRD report publication; alternatives are submitting with available information and updating later, or preparing CSRD-aligned documentation specifically for EcoVadis. Contact support early.
 
-**Is GRI better than IFRS or ESRS?** They serve different purposes: GRI is impact-focused and multi-stakeholder; IFRS is investor-focused (financial materiality); ESRS incorporates both through double materiality and is mandatory under CSRD. All three are recognised — what counts from 2026 is formal compliance. Note: "in accordance with GRI" scores maximum; "with reference to GRI" no longer does.
+**Is GRI better than IFRS or ESRS?** They serve different purposes: GRI is impact-focused and multi-stakeholder; IFRS is investor-focused (financial materiality); ESRS incorporates both through double materiality and is mandatory under CSRD. All three are recognised — what counts from 2026 is formal compliance. Note: "in accordance with GRI" can reach 100/100; "with reference to GRI" caps at 75/100.
 
 **Can US companies report with [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)?** Yes. [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) was developed by EFRAG for European SMEs but its principles apply regardless of geography, and EcoVadis recognises it as legitimate structured disclosure — comprehensive yet less burdensome than full GRI or ESRS. Consider whether VSME meets your stakeholders' expectations versus US-specific frameworks (SASB/IFRS).
 
-**Does EcoVadis accept VSME for mid-cap companies (e.g. 750 FTE)?** There is no strict prohibition, but at 750 FTE you approach mandatory CSRD territory and analysts might question a simplified standard; GRI "in accordance with" may better match stakeholder expectations at that size.
+**Does EcoVadis accept VSME for mid-cap companies (e.g. 750 FTE)?** Yes. Since Omnibus I, CSRD only covers companies with more than 1,000 employees and €450 million turnover, and the EU Voluntary Standard (formerly VSME) targets companies with up to 1,000 employees: a 750-FTE mid-cap is within its target. Analysts may still expect more at that size; GRI "in accordance with" remains the route to the top score.
 
-**Will the UK SRS be accepted?** Expected yes, once formally implemented — it aligns with ISSB, which EcoVadis already recognises. There may be a lag before methodology guidance lists it explicitly; in the interim, reference UK SRS and note the ISSB alignment.
+**Will the UK SRS be accepted?** Very likely. UK SRS S1 and S2 have been final since 25 February 2026 and are available for voluntary use; they follow ISSB, which EcoVadis already recognises. Until the methodology names them explicitly, reference UK SRS and note the ISSB alignment.
 
 **Does a [UNGC](https://unglobalcompact.org/participation/report/cop) Communication on Progress count as an external sustainability report?** A COP earns points under **Endorsements**, and may earn some Reporting credit if it includes relevant KPIs with multi-year trends — but it does not carry the weight of a formal reporting framework. If it is your primary disclosure, make it comprehensive and data-rich, and consider supplementing it.
 
-**Does EcoVadis ask about EUDR compliance?** Yes — in the Environment and Sustainable Procurement sections, especially for companies dealing in covered commodities (cattle, cocoa, coffee, palm oil, rubber, soy, wood and derivatives): deforestation policies, due diligence processes, traceability systems, risk management. As enforcement begins, compliance readiness will weigh more.
+**Does EcoVadis ask about EUDR compliance?** Yes — in the Environment and Sustainable Procurement sections, especially for companies dealing in covered commodities (cattle, cocoa, coffee, palm oil, rubber, soy, wood and derivatives): deforestation policies, due diligence processes, traceability systems, risk management. EUDR applies from 30 December 2026 to large and medium companies and from 30 June 2027 to micro and small ones: readiness will weigh more and more.
 
 ## How does materiality customisation work?
 

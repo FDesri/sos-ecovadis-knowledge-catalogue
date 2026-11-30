@@ -33,9 +33,9 @@ confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
 date_updated: 2026-08-27
-verified_at: 2026-08-27
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
+review_due: 2027-02-28
 version: 1
 status: published
 related: [whats-changing-in-2026, from-silver-to-gold]

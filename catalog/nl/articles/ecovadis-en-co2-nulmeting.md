@@ -32,11 +32,11 @@ sources: [ecovadis-medals, ecovadis-methodology, esgim-portfolio, eu-csrd, ghg-p
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [milieu-indicatoren-verzamelen, methodologie-updates-q2-2026, ecovadis-score-snel-verbeteren, van-brons-naar-zilver]
 faq:
@@ -82,7 +82,7 @@ Emissies = activiteitsdata × emissiefactoren. De **[GHG Protocol](https://ghgpr
 
 ## Hoe voedt de nulmeting uw score?
 
-- **Beleidsniveau:** verwijs naar de methodologie van de nulmeting in uw milieubeleid — "wij meten en beheren onze emissies volgens de [GHG Protocol](https://ghgprotocol.org/corporate-standard)-methodologie" klinkt geloofwaardiger dan een generiek engagement.
+- **Beleidsniveau:** verwijs naar de methodologie van de nulmeting in uw milieubeleid — "wij meten en beheren onze emissies volgens de [GHG Protocol](https://ghgprotocol.org/corporate-standard)-methodologie" klinkt geloofwaardiger dan een generiek engagement. Legt u een becijferde doelstelling vast, vermeld dan het referentiejaar: sinds 14 oktober 2026 weigert EcoVadis kwantitatieve doelstellingen zonder referentiejaar.
 - **Actieniveau:** laad de inventarisresultaten op en documenteer concrete initiatieven — energie-efficiëntie, aankoop van hernieuwbare elektriciteit, elektrificatie van de vloot. Elke gedocumenteerde actie telt.
 - **Resultaatniveau:** gerapporteerde emissiedata leveren Resultatenkrediet op; één rapporteringsjaar volstaat om gescoord te worden, en drie of meer jaren in hetzelfde document leveren een bonus op. Onthoud: EcoVadis beoordeelt het managementsysteem, niet de milieuprestatie — de omvang van de reductie levert op zich geen punten op; gekwantificeerde, gedocumenteerde rapportering wel.
 - **Erkenning door derden:** een CDP-indiening, een [SBTi](https://sciencebasedtargets.org/)-engagement of een [ISO 14001](https://www.iso.org/iso-14001-environmental-management.html)-certificering tillen de Resultatenscore over meerdere criteria tegelijk omhoog.

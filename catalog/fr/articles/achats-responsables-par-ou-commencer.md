@@ -35,11 +35,11 @@ sources: [ecovadis-methodology, eu-csddd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [mesures-achats-responsables, programmes-engagement-fournisseurs, ecovadis-et-bilan-ges-de-base]
 faq:
@@ -48,7 +48,7 @@ faq:
   - q: "Quels documents de politique faut-il pour un programme crédible ?"
     a: "Trois : un code de conduite fournisseurs (externe, signé ou reconnu, référencé dans les contrats), une politique d'achats responsables (l'approche interne de sélection et de gestion) et un processus documenté d'évaluation des risques fournisseurs. Ensemble, ils satisfont le thème Achats Responsables d'EcoVadis et créent la traçabilité que la CSDDD et la CSRD exigeront."
   - q: "La CSDDD s'applique-t-elle aux entreprises de taille intermédiaire ?"
-    a: "Pas directement — la directive 2024/1760 s'applique formellement aux entreprises de plus de 1 000 salariés et 450 M€ de chiffre d'affaires. Mais ces grands clients doivent exercer leur devoir de vigilance sur toute leur chaîne de valeur : leurs obligations ruissellent vers vous en tant que fournisseur. Avec le paquet Omnibus, la transposition est proposée pour le 26 juillet 2027, la première application au 26 juillet 2028."
+    a: "Pas directement — depuis l'Omnibus I, la directive 2024/1760 ne vise plus que les entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires mondial. Mais ces grands clients doivent exercer leur devoir de vigilance sur toute leur chaîne de valeur : leurs obligations ruissellent vers vous en tant que fournisseur. La directive Omnibus I (UE) 2026/470 fixe la transposition au 26 juillet 2028 et l'application à juillet 2029."
 ---
 
 # Achats Responsables pour les entreprises de taille intermédiaire : par où commencer ?
@@ -65,7 +65,7 @@ Trois forces convergent, quel que soit le secteur.
 
 **Les exigences clients.** Les grands acheteurs intègrent les critères ESG dans leurs achats à un rythme soutenu. Le [Baromètre Achats Responsables EcoVadis 2026](https://ecovadis.com/insights/barometer/) montre que 48 % des acheteurs ont désormais une visibilité sur les pratiques ESG de la plupart de leurs fournisseurs de rang 1 — une progression majeure depuis 2024. Cette visibilité passe par EcoVadis, les questionnaires fournisseurs et les contrôles de conformité aux codes de conduite. Les fournisseurs incapables de démontrer leur gestion de la durabilité risquent de perdre des appels d'offres et leur statut de fournisseur privilégié.
 
-**Le ruissellement réglementaire.** La directive européenne sur le [devoir de vigilance](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) ([CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj), [directive 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj)) est entrée en vigueur le 25 juillet 2024 et s'applique formellement aux grandes entreprises de plus de 1 000 salariés et 450 M€ de chiffre d'affaires mondial. Les entreprises de taille intermédiaire sont sous ce seuil — mais la directive impose à ces grandes entreprises d'exercer leur vigilance sur toute leur chaîne de valeur : leurs obligations de conformité ruissellent directement vers vous en tant que fournisseur. Avec le paquet de simplification [Omnibus](https://finance.ec.europa.eu/) (sous réserve d'adoption formelle), la transposition est proposée pour le 26 juillet 2027, la première application au 26 juillet 2028.
+**Le ruissellement réglementaire.** La directive européenne sur le [devoir de vigilance](https://eur-lex.europa.eu/eli/dir/2024/1760/oj) ([CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj), [directive 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj)) est entrée en vigueur le 25 juillet 2024 et ne s'applique plus, depuis la directive Omnibus I (UE) 2026/470, qu'aux très grandes entreprises de plus de 5 000 salariés et 1,5 Md€ de chiffre d'affaires mondial. Les entreprises de taille intermédiaire sont sous ce seuil — mais la directive impose à ces grandes entreprises d'exercer leur vigilance sur toute leur chaîne de valeur : leurs obligations de conformité ruissellent directement vers vous en tant que fournisseur. Le paquet de simplification [Omnibus](https://finance.ec.europa.eu/), adopté en février 2026, fixe la transposition au 26 juillet 2028 et l'application à juillet 2029.
 
 **Les demandes de données Scope 3.** Les clients qui poursuivent des objectifs science-based ou la conformité [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) ont besoin des données d'émissions de leur chaîne d'approvisionnement. Aujourd'hui, 30 % des fournisseurs ne transmettent aucune donnée carbone à leurs acheteurs. Les entreprises capables de fournir des données Scopes 1, 2 et 3 fiables détiennent un avantage commercial mesurable.
 

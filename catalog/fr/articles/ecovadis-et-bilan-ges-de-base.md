@@ -33,11 +33,11 @@ sources: [ecovadis-medals, ecovadis-methodology, esgim-portfolio, eu-csrd, ghg-p
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [indicateurs-environnementaux-a-collecter, evolutions-methodologiques-t2-2026, ameliorer-son-score-ecovadis-rapidement, de-bronze-a-argent]
 faq:
@@ -83,7 +83,7 @@ Pas besoin d'une grande équipe. **Scope 1 :** consommation de gaz naturel ou de
 
 ## Comment le bilan nourrit-il votre score ?
 
-- **Niveau Politiques :** référencez la méthodologie du bilan dans votre politique environnementale — « nous mesurons et gérons nos émissions selon la méthodologie [GHG Protocol](https://ghgprotocol.org/corporate-standard) » vaut mieux qu'un engagement générique.
+- **Niveau Politiques :** référencez la méthodologie du bilan dans votre politique environnementale — « nous mesurons et gérons nos émissions selon la méthodologie [GHG Protocol](https://ghgprotocol.org/corporate-standard) » vaut mieux qu'un engagement générique. Si vous fixez un objectif chiffré, donnez son année de référence : depuis le 14 octobre 2026, EcoVadis rejette les objectifs quantitatifs sans année de référence.
 - **Niveau Actions :** chargez les résultats de l'inventaire et documentez les initiatives concrètes — efficacité énergétique, achat d'électricité renouvelable, électrification de la flotte. Chaque action documentée ajoute.
 - **Niveau Résultats :** les données d'émissions rapportées créditent les Résultats ; une seule année de reporting suffit pour être noté, et trois années ou plus dans le même document rapportent un bonus. Rappel : EcoVadis évalue le système de gestion, pas la performance environnementale — l'ampleur de la réduction n'ajoute pas de points en soi ; le reporting quantifié et documenté, oui.
 - **Reconnaissance tierce :** une soumission CDP, un engagement [SBTi](https://sciencebasedtargets.org/) ou une certification [ISO 14001](https://www.iso.org/iso-14001-environmental-management.html) élèvent le score Résultats sur plusieurs critères à la fois.

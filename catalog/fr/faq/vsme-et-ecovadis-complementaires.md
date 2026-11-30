@@ -29,11 +29,11 @@ sources: [ecovadis-methodology, efrag-vsme]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [ce-qui-change-en-2026, rising-bar-exigences-croissantes-2026]
 ---
@@ -42,4 +42,4 @@ related: [ce-qui-change-en-2026, rising-bar-exigences-croissantes-2026]
 
 Ils se complètent plutôt qu'ils ne se remplacent. **EcoVadis note le système de gestion de la durabilité**, tandis que la **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) offre un cadre de reporting ESG structuré** (le standard volontaire PME développé par l'EFRAG, basé sur les [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)). Une entreprise peut utiliser la [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) pour répondre aux demandes de reporting externes des clients et régulateurs, pendant qu'EcoVadis valide ses pratiques de gouvernance internes — une approche ESG complète, accordée aux attentes des parties prenantes.
 
-Côté score : la [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) est **pleinement reconnue par EcoVadis comme cadre de reporting valide, quelle que soit la taille**. Le maximum atteignable dépend du module : **module Basic seul → jusqu'à 75/100** en Reporting ; **Basic + Comprehensive → jusqu'à 100/100, sous réserve d'une vérification tierce**. À noter : EcoVadis n'audite pas la conformité de votre rapport aux standards VSME eux-mêmes — il vérifie que le rapport contient les divulgations et KPI exigés par ses niveaux de score : un rapport de durabilité ou annuel, un alignement déclaré sur un standard reconnu, une analyse de (double) matérialité, et la vérification tierce pour le score maximal.
+Côté score : la [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) est **pleinement reconnue par EcoVadis comme cadre de reporting valide, quelle que soit la taille**. Le maximum atteignable dépend du module : **module Basic seul → jusqu'à 75/100** en Reporting ; **Basic + Comprehensive → jusqu'à 100/100, sous réserve d'une vérification tierce**. À noter : EcoVadis n'audite pas la conformité de votre rapport aux standards VSME eux-mêmes — il vérifie que le rapport contient les divulgations et KPI exigés par ses niveaux de score : un rapport de durabilité ou annuel, un alignement déclaré sur un standard reconnu, une analyse de (double) matérialité, et la vérification tierce pour le score maximal. Depuis septembre 2026, la VSME est devenue le « Voluntary Standard » de l'UE (règlement délégué (UE) 2026/1560) ; EcoVadis l'appelle « Voluntary Standard (VS/VSME) » depuis le 14 octobre 2026, sans effet sur le score.

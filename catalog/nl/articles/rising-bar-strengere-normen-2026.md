@@ -34,11 +34,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology, efrag-vsme,
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [wat-verandert-in-2026, methodologie-updates-q2-2026, van-brons-naar-zilver, waarom-een-bronzen-medaille-moeilijker-wordt, sterke-ecovadis-indieningen-opbouwen]
 faq:
@@ -108,6 +108,8 @@ Voor kleinere ondernemingen zijn ISO-certificeringen soms te duur. Goed nieuws: 
 
 **Verandering 3 — Erkenning van het [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)-rapporteringskader.** EcoVadis erkent voortaan formeel de EFRAG **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)**-standaard — het vereenvoudigde EU-kader voor kmo's buiten de [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)-scope. Rapportering volgens de **Basic Module** kan tot 75/100 halen op Rapportering (andere criteria vervuld); **Basic + Comprehensive Modules** kan de volle 100 halen. Een vereenvoudigde weg naar sterke indieningen én naar de opkomende Europese rapporteringsverwachtingen.
 
+**Wat komt er nog?** Sinds 14 oktober 2026 wordt een becijferde doelstelling zonder referentiejaar geweigerd en telt ze niet meer mee op Beleidsniveau; VSME heet er voortaan "Voluntary Standard (VS/VSME)", zonder impact op de score. Vanaf 12 januari 2027 differentieert EcoVadis de medailledrempels naargelang de grootte van de onderneming: dezelfde score kan dan een andere medaille opleveren. Eind november 2026 waren de drempels per grootte nog niet publiek.
+
 ## Welk actieplan voor 2026?
 
 - **Controleer uw beoordelingsscope** bij het begin van elke cyclus — de documentatie moet perfect aansluiten bij groep, entiteit of site.
@@ -126,3 +128,4 @@ De weg naar EcoVadis-excellentie draait niet om het systeem slim af te troeven: 
 - Rapportering = 14% van de score. Een publiek rapport is de voorwaarde voor elke score boven 50/100; 3 jaar data en 85% KPI-dekking zijn de lat voor Goud en Platinum — begin 3-4 maanden op voorhand.
 - Gekwalificeerde op zichzelf staande audits (SMETA, BSCI, TfS) kunnen certificeringen vervangen, met lagere waarde en non-conformiteitsrisico.
 - 2026: materialiteitspersonalisatie, 360° Watch gewogen op stakeholderconsensus, en VSME-erkenning (Basic = tot 75, Basic+Comprehensive = 100 op Rapportering).
+- 2027: medailledrempels per grootte vanaf 12 januari; sinds 14 oktober 2026 vraagt elke becijferde doelstelling een referentiejaar.

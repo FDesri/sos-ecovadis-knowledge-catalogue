@@ -34,11 +34,11 @@ sources: [ecovadis-medals, ecovadis-methodology, efrag-vsme, eu-csrd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [ce-qui-change-en-2026, evolutions-methodologiques-t2-2026, de-bronze-a-argent, pourquoi-la-medaille-bronze-est-plus-difficile, soumissions-ecovadis-solides-et-regulieres]
 faq:
@@ -108,6 +108,8 @@ Pour les petites entreprises, les certifications ISO peuvent être coûteuses. B
 
 **Évolution n° 3 — La reconnaissance du référentiel [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded).** EcoVadis reconnaît désormais formellement le standard EFRAG **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)** — le cadre européen simplifié pour les PME hors du champ [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj). Un reporting aligné sur le **module Basic** peut atteindre 75/100 en Rapports (autres critères remplis) ; **Basic + Comprehensive** peut atteindre 100. Une voie simplifiée vers des soumissions solides et les attentes européennes émergentes.
 
+**Et ensuite ?** Depuis le 14 octobre 2026, un objectif chiffré sans année de référence est rejeté et ne compte plus au niveau Politiques ; la VSME y est renommée « Voluntary Standard (VS/VSME) », sans effet sur le score. À partir du 12 janvier 2027, EcoVadis différencie les seuils de médailles selon la taille de l'entreprise : à score égal, la médaille peut changer. Fin novembre 2026, les seuils par taille n'étaient pas encore publics.
+
 ## Quel plan d'action pour 2026 ?
 
 - **Vérifiez votre périmètre d'évaluation** au début de chaque cycle — la documentation doit s'aligner parfaitement sur le niveau groupe, entité ou site.
@@ -126,3 +128,4 @@ Le chemin vers l'excellence EcoVadis ne consiste pas à déjouer le système : i
 - Rapports = 14 % du score. Le rapport public conditionne tout score supérieur à 50/100 ; les 3 ans de données et les 85 % de couverture KPI, eux, sont la barre de l'Or et du Platine — commencez 3-4 mois à l'avance.
 - Des audits autonomes qualifiés (SMETA, BSCI, TfS) peuvent remplacer les certifications, avec une valeur moindre et un risque de non-conformités.
 - 2026 : personnalisation de la matérialité, Veille 360° pondérée par le consensus des parties prenantes, reconnaissance du VSME (Basic = jusqu'à 75, Basic+Comprehensive = 100 en Rapports).
+- 2027 : seuils de médailles différenciés par taille à partir du 12 janvier ; depuis le 14 octobre 2026, tout objectif chiffré exige une année de référence.

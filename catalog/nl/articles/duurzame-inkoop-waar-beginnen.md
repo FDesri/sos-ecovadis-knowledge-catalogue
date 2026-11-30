@@ -34,11 +34,11 @@ sources: [ecovadis-methodology, eu-csddd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [duurzame-inkoop-maatregelen, leveranciersengagement-programmas, ecovadis-en-co2-nulmeting]
 faq:
@@ -47,7 +47,7 @@ faq:
   - q: "Welke beleidsdocumenten heeft een geloofwaardig programma nodig?"
     a: "Drie: een gedragscode voor leveranciers (extern, ondertekend of erkend, gerefereerd in contracten), een duurzaam-inkoopbeleid (de interne aanpak van selectie en beheer) en een gedocumenteerd risicobeoordelingsproces voor leveranciers. Samen voldoen ze aan het thema Duurzame Inkoop van EcoVadis en creëren ze het papieren spoor dat CSDDD en CSRD zullen vereisen."
   - q: "Is de CSDDD van toepassing op middelgrote ondernemingen?"
-    a: "Niet rechtstreeks — richtlijn 2024/1760 geldt formeel voor ondernemingen met meer dan 1.000 werknemers en 450 miljoen euro omzet. Maar die grote klanten moeten zorgplicht uitoefenen over hun hele waardeketen: hun verplichtingen sijpelen door naar u als leverancier. Met het Omnibus-pakket is de omzetting voorgesteld tegen 26 juli 2027, de eerste toepassing vanaf 26 juli 2028."
+    a: "Niet rechtstreeks — sinds Omnibus I geldt richtlijn 2024/1760 enkel nog voor ondernemingen met meer dan 5.000 werknemers en 1,5 miljard euro wereldwijde omzet. Maar die grote klanten moeten zorgplicht uitoefenen over hun hele waardeketen: hun verplichtingen sijpelen door naar u als leverancier. Omnibus I (richtlijn (EU) 2026/470) legt de omzetting vast tegen 26 juli 2028 en de toepassing vanaf juli 2029."
 ---
 
 # Duurzame Inkoop voor middelgrote ondernemingen: waar beginnen?
@@ -64,7 +64,7 @@ Drie krachten komen samen, ongeacht de sector.
 
 **Klanteneisen.** Grote kopers integreren ESG-criteria in hoog tempo in hun inkoop. De EcoVadis [Sustainable Procurement Barometer 2026](https://ecovadis.com/insights/barometer/) stelde vast dat 48% van de kopers nu zicht heeft op de ESG-praktijken van de meeste van hun Tier 1-leveranciers — een forse stijging sinds 2024. Dat zicht wordt gebouwd met EcoVadis, leveranciersvragenlijsten en conformiteitscontroles op gedragscodes. Leveranciers die hun duurzaamheidsbeheer niet kunnen aantonen, riskeren aanbestedingen en hun status van voorkeursleverancier te verliezen.
 
-**Regelgevende doorsijpeling.** De Europese richtlijn inzake zorgplicht ([CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj), [richtlijn 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj)) trad in werking op 25 juli 2024 en geldt formeel voor grote ondernemingen met meer dan 1.000 werknemers en meer dan 450 miljoen euro wereldwijde omzet. Middelgrote ondernemingen zitten onder die drempel — maar de richtlijn verplicht die grote ondernemingen tot zorgvuldigheid over hun hele waardeketen: hun nalevingsverplichtingen sijpelen rechtstreeks door naar u als leverancier. Met het [Omnibus](https://finance.ec.europa.eu/)-vereenvoudigingspakket (onder voorbehoud van formele goedkeuring) is de omzetting voorgesteld tegen 26 juli 2027, met eerste toepassing vanaf 26 juli 2028.
+**Regelgevende doorsijpeling.** De Europese richtlijn inzake zorgplicht ([CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj), [richtlijn 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj)) trad in werking op 25 juli 2024 en geldt sinds Omnibus I (richtlijn (EU) 2026/470) enkel nog voor zeer grote ondernemingen met meer dan 5.000 werknemers en meer dan 1,5 miljard euro wereldwijde omzet. Middelgrote ondernemingen zitten onder die drempel — maar de richtlijn verplicht die grote ondernemingen tot zorgvuldigheid over hun hele waardeketen: hun nalevingsverplichtingen sijpelen rechtstreeks door naar u als leverancier. Het [Omnibus](https://finance.ec.europa.eu/)-vereenvoudigingspakket, goedgekeurd in februari 2026, legt de omzetting vast tegen 26 juli 2028 en de toepassing vanaf juli 2029.
 
 **Vragen naar Scope 3-data.** Klanten die science-based doelen of [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)-naleving nastreven, hebben emissiedata uit hun toeleveringsketen nodig. Vandaag levert 30% van de leveranciers geen enkele koolstofdata aan hun kopers. Ondernemingen die betrouwbare Scope 1-, 2- en 3-data kunnen leveren, hebben een meetbaar commercieel voordeel.
 

@@ -33,11 +33,11 @@ sources: [ecovadis-methodology, eu-csddd]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [sustainable-procurement-measures, ecovadis-supplier-engagement-programmes, ecovadis-and-ghg-baseline]
 faq:
@@ -46,7 +46,7 @@ faq:
   - q: "Which policy documents does a credible programme need?"
     a: "Three: a supplier code of conduct (external, signed or acknowledged, referenced in contracts), a sustainable procurement policy (internal approach to selection and management), and a documented supplier risk assessment process. Together they satisfy the EcoVadis Sustainable Procurement theme and create the paper trail CSDDD and CSRD will require."
   - q: "Does the CSDDD apply to mid-market companies?"
-    a: "Not directly — Directive 2024/1760 formally applies to companies with more than 1,000 employees and €450 million turnover. But those large customers must exercise due diligence across their value chains, so their obligations flow to you as a supplier. Under the Omnibus package, transposition is proposed by 26 July 2027, first application from 26 July 2028."
+    a: "Not directly — since Omnibus I, Directive 2024/1760 only covers companies with more than 5,000 employees and €1.5 billion worldwide turnover. But those large customers must exercise due diligence across their value chains, so their obligations flow to you as a supplier. Omnibus I (Directive (EU) 2026/470) sets transposition by 26 July 2028 and application from July 2029."
 ---
 
 # Sustainable procurement for mid-market companies: where to start
@@ -63,7 +63,7 @@ Three forces are converging, regardless of sector.
 
 **Customer requirements.** Large buyers are integrating ESG criteria into procurement at pace. The EcoVadis [Sustainable Procurement Barometer 2026](https://ecovadis.com/insights/barometer/) found that 48% of buyers now have visibility of ESG practices for most of their Tier 1 suppliers — a major increase since 2024. That visibility is built through EcoVadis, supplier questionnaires and code-of-conduct compliance checks. Suppliers who cannot demonstrate their sustainability management risk losing tenders and preferred-supplier status.
 
-**Regulatory trickle-down.** The EU Corporate Sustainability Due Diligence Directive ([CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj), [Directive 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj)) entered into force on 25 July 2024 and formally applies to large companies with more than 1,000 employees and more than €450 million in global turnover. Mid-market companies sit below that threshold — but the Directive requires those large companies to exercise due diligence across their value chains, so their compliance obligations flow directly to you as a supplier. Under the [Omnibus](https://finance.ec.europa.eu/) simplification package (subject to formal adoption), transposition is proposed by 26 July 2027, with first application from 26 July 2028.
+**Regulatory trickle-down.** The EU Corporate Sustainability Due Diligence Directive ([CSDDD](https://eur-lex.europa.eu/eli/dir/2024/1760/oj), [Directive 2024/1760](https://eur-lex.europa.eu/eli/dir/2024/1760/oj)) entered into force on 25 July 2024 and since Omnibus I (Directive (EU) 2026/470) only applies to very large companies with more than 5,000 employees and more than €1.5 billion in global turnover. Mid-market companies sit below that threshold — but the Directive requires those large companies to exercise due diligence across their value chains, so their compliance obligations flow directly to you as a supplier. The [Omnibus](https://finance.ec.europa.eu/) simplification package, adopted in February 2026, sets transposition by 26 July 2028 and application from July 2029.
 
 **Scope 3 data demands.** Customers pursuing science-based targets or [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) compliance need emissions data from their supply chains. Currently, 30% of suppliers provide no carbon data whatsoever to their buyers. Companies that can provide reliable Scope 1, 2 and 3 data hold a measurable commercial advantage.
 

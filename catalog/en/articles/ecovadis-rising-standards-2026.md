@@ -33,11 +33,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology, efrag-vsme,
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [whats-changing-in-2026, ecovadis-methodology-updates-q2-2026, from-bronze-to-silver, why-keeping-a-bronze-medal-is-harder, build-strong-ecovadis-submissions-consistently]
 faq:
@@ -107,6 +107,8 @@ For smaller companies, ISO certifications can be costly. Good news: **sustainabi
 
 **Change #3 — [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) reporting framework recognition.** EcoVadis now formally recognises the EFRAG **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)** standard — the simplified EU framework for SMEs outside [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) scope. Reporting aligned with the VSME **Basic Module** can reach 75/100 on Reporting (other criteria met); **Basic + Comprehensive Modules** can reach the full 100. A streamlined path for EU-exposed SMEs to strong submissions and emerging European reporting expectations.
 
+**What comes next?** Since 14 October 2026, a quantified target without a baseline year is rejected and no longer counts at Policy level; VSME is renamed "Voluntary Standard (VS/VSME)", with no score impact. From 12 January 2027, EcoVadis differentiates medal thresholds by company size: the same score may lead to a different medal. At the end of November 2026, the size-based thresholds were not yet public.
+
 ## What action plan for 2026?
 
 - **Verify your assessment scope** at the outset of each cycle — documentation must align perfectly with group, entity or site level.
@@ -125,3 +127,4 @@ The pathway to EcoVadis excellence isn't about gaming the system: it's about gen
 - Reporting = 14% of the score. A public report gates any score above 50/100; three years of data and 85% KPI coverage are the Gold and Platinum bar — start 3-4 months ahead.
 - Qualified standalone audits (SMETA, BSCI, TfS) can substitute for certifications, at lower value and with non-conformity risk.
 - 2026: materiality customisation, stakeholder-consensus-weighted 360° Watch, and VSME recognition (Basic = up to 75, Basic+Comprehensive = 100 on Reporting).
+- 2027: medal thresholds differentiated by size from 12 January; since 14 October 2026, every quantified target needs a baseline year.

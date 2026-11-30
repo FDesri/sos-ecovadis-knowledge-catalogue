@@ -34,11 +34,11 @@ sources: [ecovadis-medals, ecovadis-methodology, efrag-vsme, eu-csrd, gri-standa
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [rising-bar-exigences-croissantes-2026, evolutions-methodologiques-t2-2026, comprendre-la-fiche-devaluation-ecovadis, soumissions-ecovadis-solides-et-regulieres]
 faq:
@@ -86,21 +86,21 @@ faq:
 
 **EcoVadis reconnaîtra-t-il le reporting [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) comme le [GRI](https://www.globalreporting.org/standards/) ?** Oui : les [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) (standards de la CSRD) sont reconnus comme cadre formel. Dès 2026, la conformité formelle compte plus que la simple « référence » — un reporting en conformité avec les ESRS obtient tous les points, comme le [GRI](https://www.globalreporting.org/standards/) « in accordance with ».
 
-**« With reference to GRI » ne suffit-il plus ?** Exact — changement majeur de 2026. Auparavant, « préparé en référence au GRI » rapportait des points sans conformité complète ; désormais EcoVadis exige « in accordance with » GRI (ou un usage substantiel démontré des indicateurs et principes), et de même pour CSRD/ESRS. L'adoption partielle garde un crédit ; les meilleurs scores exigent la conformité formelle. C'est le reflet de la vigilance accrue anti-greenwashing.
+**« With reference to GRI » ne suffit-il plus ?** Il suffit pour un bon score, pas pour le maximum. Depuis le 14 avril 2026, un rapport « with reference to » GRI peut atteindre 75/100 en Rapports si les autres critères de qualité sont remplis ; auparavant, il ne donnait qu'un point fort, sans score spécifique. Le 100/100 reste réservé au « in accordance with » GRI, à la conformité ESRS ou à la VSME complète.
 
 **Notre fenêtre de réévaluation ne colle pas aux échéances CSRD de la vague 1. Que faire ?** EcoVadis offre de la flexibilité : demandez une extension de validité de la fiche ou un report de réévaluation via le support, avec justification claire. Beaucoup calent leur soumission après la publication du rapport CSRD ; autres options : soumettre avec l'information disponible et mettre à jour ensuite, ou préparer une documentation alignée CSRD spécifiquement pour EcoVadis. Contactez le support tôt.
 
-**Le GRI est-il meilleur que l'IFRS ou les ESRS ?** Ils servent des objectifs différents : GRI est centré sur l'impact et multi-parties prenantes ; IFRS vise les investisseurs (matérialité financière) ; les ESRS intègrent les deux via la double matérialité et s'imposent sous la CSRD. Les trois sont reconnus — ce qui compte dès 2026, c'est la conformité formelle. Note : « in accordance with GRI » score au maximum ; « in reference to GRI » ne le fait plus.
+**Le GRI est-il meilleur que l'IFRS ou les ESRS ?** Ils servent des objectifs différents : GRI est centré sur l'impact et multi-parties prenantes ; IFRS vise les investisseurs (matérialité financière) ; les ESRS intègrent les deux via la double matérialité et s'imposent sous la CSRD. Les trois sont reconnus — ce qui compte dès 2026, c'est la conformité formelle. Note : « in accordance with GRI » peut atteindre 100/100 ; « with reference to GRI » plafonne à 75/100.
 
 **Une entreprise américaine peut-elle rapporter en [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) ?** Oui. Le [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) a été développé par l'EFRAG pour les PME européennes, mais ses principes s'appliquent partout, et EcoVadis le reconnaît comme divulgation structurée légitime — complète et moins lourde qu'un GRI ou ESRS intégral. Vérifiez qu'il répond aussi aux attentes de vos parties prenantes face aux cadres américains (SASB/IFRS).
 
-**EcoVadis accepte-t-il le VSME pour une mid-cap (750 ETP, par exemple) ?** Pas d'interdiction stricte, mais à 750 ETP vous approchez du champ CSRD obligatoire et les analystes peuvent questionner un standard simplifié ; à cette taille, le GRI « in accordance with » colle sans doute mieux aux attentes.
+**EcoVadis accepte-t-il le VSME pour une mid-cap (750 ETP, par exemple) ?** Oui. Depuis l'Omnibus I, la CSRD ne vise plus que les entreprises de plus de 1 000 salariés et 450 M€ de chiffre d'affaires, et le standard volontaire de l'UE (ex-VSME) s'adresse aux entreprises jusqu'à 1 000 salariés : une mid-cap de 750 ETP est dans sa cible. Les analystes peuvent toutefois attendre davantage à cette taille ; le GRI « in accordance with » reste la voie vers le score maximal.
 
-**Le UK SRS sera-t-il accepté ?** Attendu : oui, une fois formellement en vigueur — il s'aligne sur l'ISSB, déjà reconnu. Un délai est possible avant sa mention explicite dans la méthodologie ; entre-temps, référencez le UK SRS en notant l'alignement ISSB.
+**Le UK SRS sera-t-il accepté ?** Très probablement. Les UK SRS S1 et S2 sont publiés en version finale depuis le 25 février 2026 et utilisables sur une base volontaire ; ils reprennent l'ISSB, déjà reconnu par EcoVadis. En attendant une mention explicite dans la méthodologie, référencez le UK SRS en notant l'alignement ISSB.
 
 **Une Communication on Progress [UNGC](https://unglobalcompact.org/participation/report/cop) compte-t-elle comme rapport externe ?** Une COP rapporte des points en **Adhésions**, et peut donner un crédit Rapports si elle contient des KPI pertinents avec tendances pluriannuelles — mais elle n'a pas le poids d'un cadre de reporting formel. Si c'est votre divulgation principale, rendez-la complète et riche en données, et envisagez de la compléter.
 
-**EcoVadis interroge-t-il sur la conformité EUDR ?** Oui — dans les sections Environnement et Achats Responsables, surtout pour les entreprises traitant les matières premières couvertes (bovins, cacao, café, huile de palme, caoutchouc, soja, bois et dérivés) : politiques de déforestation, processus de vigilance, systèmes de traçabilité, gestion des risques. Avec l'entrée en application, la préparation pèsera de plus en plus.
+**EcoVadis interroge-t-il sur la conformité EUDR ?** Oui — dans les sections Environnement et Achats Responsables, surtout pour les entreprises traitant les matières premières couvertes (bovins, cacao, café, huile de palme, caoutchouc, soja, bois et dérivés) : politiques de déforestation, processus de vigilance, systèmes de traçabilité, gestion des risques. L'EUDR s'applique le 30 décembre 2026 aux grandes et moyennes entreprises et le 30 juin 2027 aux micro et petites : la préparation pèsera de plus en plus.
 
 ## Comment fonctionne la personnalisation de la matérialité ?
 

@@ -32,11 +32,11 @@ sources: [ecovadis-medals, ecovadis-methodology, esgim-portfolio, eu-csrd, ghg-p
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [environmental-indicators-to-collect, ecovadis-methodology-updates-q2-2026, improve-your-ecovadis-score-fast, from-bronze-to-silver]
 faq:
@@ -82,7 +82,7 @@ Emissions = activity data × emission factors. The **[GHG Protocol](https://ghgp
 
 ## How does the baseline feed your score?
 
-- **Policy level:** reference the baseline methodology in your environmental policy — "we measure and manage emissions in line with [GHG Protocol](https://ghgprotocol.org/corporate-standard) methodology" beats a generic commitment.
+- **Policy level:** reference the baseline methodology in your environmental policy — "we measure and manage emissions in line with [GHG Protocol](https://ghgprotocol.org/corporate-standard) methodology" beats a generic commitment. If you set a quantified target, state its baseline year: since 14 October 2026, EcoVadis rejects quantitative targets without one.
 - **Actions level:** upload the inventory results and document specific initiatives — efficiency upgrades, renewable procurement, fleet electrification. Each documented action adds.
 - **Results level:** reported emissions data earns Results credit; one reporting year is enough to be scored, and three or more years in the same document earns a bonus. Remember: EcoVadis assesses the management system, not environmental performance — the size of the reduction does not add points; quantified, documented reporting does.
 - **Third-party recognition:** CDP submissions, [SBTi](https://sciencebasedtargets.org/) commitments or [ISO 14001](https://www.iso.org/iso-14001-environmental-management.html) certification lift the Results score across multiple criteria at once.

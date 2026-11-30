@@ -35,11 +35,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [ecovadis-rising-standards-2026, why-keeping-a-bronze-medal-is-harder, ecovadis-activated-criteria-by-sector, understanding-the-ecovadis-scorecard]
 faq:
@@ -103,7 +103,7 @@ Belgium is a major biopharma hub (Pfizer, GSK, Janssen): equipment makers face s
 
 ## What should you expect in 2025-2026?
 
-Since 1 January 2025, **unrounded scores** reward fine-grained progress (60 → 62.3). From 2026: **[GRI](https://www.globalreporting.org/standards/)** alignment becomes stricter (a mere "reference to [GRI](https://www.globalreporting.org/standards/)" is no longer enough — substantial use of the indicators is required), and EcoVadis puts more value on **public KPI disclosure** (website, annual report) than on internal documents. For SMEs outside [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) scope, the **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)** standard is integrated: **Basic module → maximum score 75/100**, **Comprehensive module → up to 100/100**.
+Since 1 January 2025, **unrounded scores** reward fine-grained progress (60 → 62.3). From 2026: a **[GRI](https://www.globalreporting.org/standards/)** "with reference to" report can reach 75/100 on Reporting since April 2026, while "in accordance with" remains the route to 100/100, and EcoVadis puts more value on **public KPI disclosure** (website, annual report) than on internal documents. For SMEs outside [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj) scope, the **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)** standard is integrated: **Basic module → maximum score 75/100**, **Comprehensive module → up to 100/100**.
 
 ## What are the three strategic axes?
 
@@ -118,3 +118,4 @@ Since 1 January 2025, **unrounded scores** reward fine-grained progress (60 → 
 - Committed (45+) and Fast Mover (34-44, +6 pts/18 months) recognise the foundation and the momentum.
 - The [360° Watch](https://ecovadis.com/) can cancel eligibility regardless of score; [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) caps at 75 (Basic) or opens 100 (Comprehensive).
 - Belgian packaging and pharma equipment: historically excellent sectors, so the bar sits even higher — and the RHI makes the score a condition of pharma panel access.
+- From 12 January 2027, EcoVadis differentiates medal thresholds by company size: one to watch closely for Belgian SMEs.

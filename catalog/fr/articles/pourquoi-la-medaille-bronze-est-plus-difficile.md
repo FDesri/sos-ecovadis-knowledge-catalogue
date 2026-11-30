@@ -34,11 +34,11 @@ sources: [ecovadis-360-watch, ecovadis-medals, ecovadis-methodology, efrag-vsme,
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [rising-bar-exigences-croissantes-2026, risques-environnementaux-externes, perturbations-environnementales, du-badge-committed-a-la-medaille-bronze]
 faq:
@@ -74,6 +74,10 @@ En trois ans, EcoVadis a changé de nature : d'un score fixe à une compétition
 - **Valorisation des normes [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) et [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)** : de nouveaux points forts pour les rapports conformes au standard [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) de l'EFRAG (PME européennes) et à la [CSRD](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)/[ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj).
 - **Intégration des risques environnementaux externes** ([ENV7003](risques-environnementaux-externes.md)) et des **actions face aux perturbations environnementales externes** ([ENV7012](perturbations-environnementales.md)).
 
+**En 2027 (annoncé) :**
+
+- **Seuils de médailles différenciés par taille** : à partir du 12 janvier 2027, les seuils varient selon la taille de l'entreprise. Les petites entreprises pourraient obtenir une médaille plus facilement ; les grandes, garder l'Or ou le Platine plus difficilement.
+
 ## Pourquoi obtenir et conserver une médaille est-il devenu plus difficile ?
 
 - **Une compétition continue (percentiles vs scores fixes)** : les seuils de score montent constamment à mesure que le réseau EcoVadis s'élargit et s'améliore. Le score indicatif estimé pour l'Or est passé de **77/100 en juillet 2025 à 78/100 en janvier 2026**.
@@ -87,3 +91,4 @@ En trois ans, EcoVadis a changé de nature : d'un score fixe à une compétition
 - 2025 a durci le questionnaire (économie circulaire, salaire décent) et créé la catégorie XL.
 - 2026 personnalise la matérialité, affine le 360° Watch et valorise [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded)/ESRS.
 - Les quatre effets combinés : seuils croissants, reporting public exigé, preuves à ventilation stricte, et un 360° Watch capable de bloquer les médailles 3 à 5 ans.
+- 2027 différencie les seuils de médailles selon la taille de l'entreprise.

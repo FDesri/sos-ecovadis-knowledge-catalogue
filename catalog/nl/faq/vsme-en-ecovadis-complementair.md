@@ -29,11 +29,11 @@ sources: [ecovadis-methodology, efrag-vsme]
 confidentiality: public
 reliability: expert-drafted
 date_created: 2026-08-27
-date_updated: 2026-08-27
-verified_at: 2026-08-27
+date_updated: 2026-11-30
+verified_at: 2026-11-30
 volatility: event-driven
-review_due: 2026-11-27
-version: 1
+review_due: 2027-02-28
+version: 2
 status: published
 related: [wat-verandert-in-2026, rising-bar-strengere-normen-2026]
 ---
@@ -42,4 +42,4 @@ related: [wat-verandert-in-2026, rising-bar-strengere-normen-2026]
 
 Ze vullen elkaar aan in plaats van elkaar te vervangen. **EcoVadis scoort het duurzaamheidsmanagementsysteem**, terwijl **[VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) een gestructureerd ESG-rapporteringskader biedt** (de vrijwillige kmo-standaard van EFRAG, gebaseerd op de [ESRS](https://eur-lex.europa.eu/eli/dir/2022/2464/oj)). Een onderneming kan [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) gebruiken voor de externe rapporteringsvragen van klanten en regelgevers, terwijl EcoVadis de interne governancepraktijken valideert — een volledige ESG-aanpak, afgestemd op de verwachtingen van de stakeholders.
 
-Qua score: [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) is **volledig erkend door EcoVadis als geldig rapporteringskader, ongeacht de grootte**. Het haalbare maximum hangt af van de module: **alleen Basic-module → tot 75/100** op de indicator Rapportering; **Basic + Comprehensive → tot 100/100, mits externe verificatie**. Let op: EcoVadis auditeert niet of uw rapport aan de VSME-normen zelf voldoet — het controleert of het rapport de vereiste toelichtingen en KPI's bevat: een duurzaamheids- of jaarverslag, een verklaarde afstemming op een erkende standaard, een (dubbele) materialiteitsanalyse, en externe verificatie voor de topscore.
+Qua score: [VSME](https://www.efrag.org/en/projects/voluntary-reporting-standard-for-smes-vsme/concluded) is **volledig erkend door EcoVadis als geldig rapporteringskader, ongeacht de grootte**. Het haalbare maximum hangt af van de module: **alleen Basic-module → tot 75/100** op de indicator Rapportering; **Basic + Comprehensive → tot 100/100, mits externe verificatie**. Let op: EcoVadis auditeert niet of uw rapport aan de VSME-normen zelf voldoet — het controleert of het rapport de vereiste toelichtingen en KPI's bevat: een duurzaamheids- of jaarverslag, een verklaarde afstemming op een erkende standaard, een (dubbele) materialiteitsanalyse, en externe verificatie voor de topscore. Sinds september 2026 is de VSME de Europese "Voluntary Standard" geworden (gedelegeerde verordening (EU) 2026/1560); EcoVadis noemt ze sinds 14 oktober 2026 "Voluntary Standard (VS/VSME)", zonder impact op de score.

@@ -145,7 +145,7 @@ export default function (eleventyConfig) {
   // plutôt que dans un fichier de données déposé sous catalog/, pour que la
   // couche de rendu tienne dans un seul fichier à la racine.
   // Une fiche qui n'est pas en `status: published` n'est pas rendue (D19).
-  eleventyConfig.addPreprocessor("catalogue", "md", (data) => {
+  eleventyConfig.addPreprocessor("catalogue", "md", (data, content) => {
     const p = (data.page && data.page.inputPath) || "";
     if (!p.includes("/catalog/")) return;
     if (data.status !== "published") return false;
@@ -153,6 +153,21 @@ export default function (eleventyConfig) {
     if (kb.excluded.includes(data.id)) return false;
 
     const l = lang(data);
+
+    // Liens entre fiches écrits comme des fichiers source, par exemple
+    // [texte](de-l-argent-a-l-or.md) ou [texte](../pricing/xxx.md) : ils
+    // donnaient des 404 une fois publiés (Search Console, 30/11/2026). On les
+    // remplace par l'URL publiée de la fiche, retrouvée par son slug dans la
+    // langue de la page. Un slug inconnu arrête le build plutôt que de
+    // publier un lien mort.
+    const body = content.replace(
+      /\]\((?:\.\.\/[\w-]+\/)?([\w-]+)\.md(#[\w-]+)?\)/g,
+      (m, slug, anchor) => {
+        const target = kb.bySlug[l] && kb.bySlug[l][slug];
+        if (!target) throw new Error(`lien vers une fiche inconnue (${l}) : ${m} dans ${p}`);
+        return `](${target.url}${anchor || ""})`;
+      },
+    );
     data.layout = "layouts/object.njk";
     data.htmlLang = l;
     data.permalink = pathFor(l, data.type, data.slug) + "index.html";
@@ -165,6 +180,7 @@ export default function (eleventyConfig) {
     data.relatedItems = (data.related || [])
       .map((slug) => kb.bySlug[l] && kb.bySlug[l][slug])
       .filter(Boolean);
+    return body;
   });
 
   // Fabriques de JSON-LD accessibles depuis le front matter des gabarits.

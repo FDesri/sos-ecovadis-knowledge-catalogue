@@ -60,6 +60,16 @@ for (const p of pages) {
   }
 }
 
+// 4 bis. Aucun lien relatif : un href comme "xxx.md" ou "../pricing/xxx.md"
+// échappe au contrôle 4 et finit en 404 chez Google (Search Console, 30/11/2026).
+for (const p of pages) {
+  const html = fs.readFileSync(p, "utf8");
+  const from = "/" + path.relative(OUT, p).replace(/index\.html$/, "").replace(/\\/g, "/");
+  for (const m of html.matchAll(/href="([^"]*)"/g)) {
+    if (!/^(\/|https?:|mailto:|tel:|#)/.test(m[1])) note(`lien relatif : ${from} -> ${m[1]}`);
+  }
+}
+
 // 5. Fichiers machine à la racine
 for (const f of ["robots.txt", "sitemap.xml", "llms.txt", "catalog.json", "404.html"]) {
   if (!fs.existsSync(path.join(OUT, f))) note(`fichier machine absent : /${f}`);
